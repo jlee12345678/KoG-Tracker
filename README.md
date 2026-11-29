@@ -40,6 +40,7 @@ py kog_tracker.py # Runs program
 - [x] Weekly stats (maps completed in a certain week)
 - [ ] Option to print out the hardest map difficulty that the user has completed
 - [x] Option to print out what date the user completed their first map of a certain difficulty (easy, main, hard, insane, extreme)
+- [ ] Graph to track points progression over time
 
 ## Demo
 
