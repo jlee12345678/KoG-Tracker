@@ -47,7 +47,7 @@ def obtain_map_info():
 
 # This function allows the user to add a new map completion to the CSV file.
 def add_map_completion():
-    with open ("src/maps.csv", "a") as f:
+    with open (r"src\maps.csv", "a") as f:
         map_name, points, difficulty, sub_difficulty, date_completed = obtain_map_info()
         print(f"Map Name: {map_name}, Points: {points}, Difficulty: {difficulty}, Sub-Difficulty: {sub_difficulty}, Date Completed: {date_completed}")
         # Confirms with the user that the information they entered is correct before adding it to the dataframe.
@@ -99,7 +99,7 @@ def view_weekly_stats():
 option = input("Enter your option (1-6): ")
 while option != "6":
     # Creates a dataframe from the map_completions.csv file, which contains information about the maps the user has completed.
-    maps_df = pd.read_csv("src/maps.csv", names=["Name", "Points", "Difficulty", "Sub-Difficulty", "Date"], sep=",", header=0)
+    maps_df = pd.read_csv(r"src\maps.csv", names=["Name", "Points", "Difficulty", "Sub-Difficulty", "Date"], sep=",", header=0)
     maps_df["Date"] = maps_df["Date"].replace(np.nan, "Date not specified")
     if option == "1":
         add_map_completion()

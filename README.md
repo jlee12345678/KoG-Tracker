@@ -23,7 +23,7 @@ This program allows users to input maps they have completed. The maps are stored
 Note: You need to have python and pandas installed to run this program.
 ```bash
 git clone https://github.com/jlee12345678/KoG-Tracker.git
-cd KoG_Tracker/src
+cd KoG-Tracker/src
 ```
 
 ## Usage
